@@ -1,4 +1,4 @@
-# Jackson datatypes: Joda
+# Jackson datatype: Joda
 
 ## Licensing
 
