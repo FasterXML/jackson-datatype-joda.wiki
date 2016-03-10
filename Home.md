@@ -22,5 +22,5 @@ Note: only needed if using a build system that requires local jars; otherwise yo
 Also note that typically minor versions of Jackson components need to match, although usually older version of annotations will work with newer core versions (assuming same major version).
 
 * [2.7.0](http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-joda/2.7.0/jackson-datatype-joda-2.7.0.jar) (10-Jan-2016)
-* [2.6.5](http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-joda/2.6.4/jackson-datatype-joda-2.6.4.jar) (07-Dec-2015)
+* [2.6.5](http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-joda/2.6.5/jackson-datatype-joda-2.6.5.jar) (19-Jan-2016)
 * [2.4.6](http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-joda/2.4.1/jackson-datatype-joda-2.4.6.jar) (23-Apr-2015)
