@@ -8,7 +8,10 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadocs
 
-* [2.14](http://FasterXML.github.io/jackson-datatype-joda/javadoc/2.14/)
+https://javadoc.io/doc/com.fasterxml.jackson.datatype/jackson-datatype-joda/latest/index.html
+
+#### Legacy docs
+
 * [2.13](http://FasterXML.github.io/jackson-datatype-joda/javadoc/2.13/)
 * [2.12](http://FasterXML.github.io/jackson-datatype-joda/javadoc/2.12/)
 * [2.11](http://FasterXML.github.io/jackson-datatype-joda/javadoc/2.11/)
